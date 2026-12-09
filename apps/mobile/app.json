@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "VYBE",
+    "slug": "vybe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "vybe",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vybe.app"
+    },
+    "android": {
+      "package": "com.vybe.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#08090D"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
